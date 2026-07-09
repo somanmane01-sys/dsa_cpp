@@ -1,0 +1,6 @@
+15. Two Sum // LC(1) // Two pointer // BF = O(n2), BET = hashing O(n) {actual OP};
+16. Sort Colors // LC(75) // Dutch National Flag // BF = O(n) {2n};
+17. Majority Element // LC(169) // Moore Majority Vote // BF = O(n2), BET = hashing O(n);
+18. Maximum Subarray Sum // LC(53) // Kadane's // BF = O(n2);
+19. 
+
